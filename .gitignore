@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.a
+
+# IDEs and OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Custom Docs (requested to be ignored)
+EXPLANATION.md
+DEMO.md
