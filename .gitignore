@@ -4,6 +4,10 @@ bin/
 *.o
 *.a
 
+# ITCH sample data (multi-GB; fetch with scripts/get_itch.sh)
+data/*.NASDAQ_ITCH50
+data/*.gz
+
 # IDEs and OS files
 .DS_Store
 .vscode/
